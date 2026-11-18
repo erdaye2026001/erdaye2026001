@@ -1,23 +1,23 @@
 ### Hi, I am erdaye2026001 👋
 
-Backend dev. Go / Rust / a bit of TypeScript. 写点小工具，顺手开源。
+Student. Algorithms and competitive programming. 偶尔写点脚本自动化。
 
 **最近在折腾**
 
-- TCP 重传与 RTT
-- goroutine 调度器
+- SQL 索引选择
+- Rust 所有权
 
 **这个号的日常**
 
 | 动作 | 次数 |
 | --- | --- |
-| profile | 6 |
-| star | 24 |
-| browse | 18 |
-| watch | 5 |
-| commit | 6 |
-| readme | 3 |
-| gist | 2 |
-| fork | 2 |
+| profile | 7 |
+| star | 29 |
+| browse | 24 |
+| watch | 8 |
+| commit | 12 |
+| readme | 4 |
+| gist | 4 |
+| fork | 3 |
 
-<sub>last updated 2026-11-15</sub>
+<sub>last updated 2026-11-18</sub>
