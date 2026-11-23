@@ -1,23 +1,24 @@
 ### Hi, I am erdaye2026001 👋
 
-Frontend @ home. React, Tailwind, and too many unfinished side projects.
+Learning in public. Python, data pipeline, occasionally tinkering with LLM tooling.
 
 **最近在折腾**
 
-- Rust 所有权
-- SQL 索引选择
+- TypeScript 泛型约束
+- React 渲染时序
 
 **这个号的日常**
 
 | 动作 | 次数 |
 | --- | --- |
 | profile | 9 |
-| star | 34 |
-| browse | 28 |
-| watch | 10 |
-| commit | 15 |
-| readme | 5 |
-| gist | 5 |
-| fork | 5 |
+| star | 38 |
+| browse | 31 |
+| watch | 13 |
+| commit | 16 |
+| readme | 6 |
+| gist | 6 |
+| fork | 6 |
+| unstar | 1 |
 
-<sub>last updated 2026-11-21</sub>
+<sub>last updated 2026-11-23</sub>
